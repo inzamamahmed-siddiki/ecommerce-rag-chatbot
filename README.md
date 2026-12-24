@@ -1,15 +1,15 @@
 # 🛒 E-Commerce Chatbot (RAG + Text-to-SQL)
 
-A chatbot for an e-commerce platform that answers policy questions and searches products in plain English.
+A chatbot for an e-commerce platform that answers policy questions and searches products in plain English. A semantic router sends each question to the right pipeline: FAQ retrieval or database search.
 
 ## 📸 Demo
 **Product search**
 
-PASTE-PRODUCT-SCREENSHOT-HERE
+![Product search: top rated Puma shoes under Rs. 3000](images/product-search.png)
 
 **FAQ answers**
 
-PASTE-FAQ-SCREENSHOT-HERE
+![FAQ answers on payments, returns and refunds](images/faq-answers.png)
 
 ## ✨ What It Does
 | You ask | How it answers |
@@ -50,5 +50,8 @@ streamlit run main.py
 
 ## ⚠️ Limitations
 - Proof of concept with two intents (FAQ and product search)
+- Questions that match neither intent get a "not implemented" message
+- FAQ answers can combine details from two retrieved entries, so check them against the FAQ file
+- Each question is answered on its own, without earlier chat context
 - Only `SELECT` queries are run, but generated SQL is not otherwise validated
-- Product answers use only the first 10 matching results
+- Product answers use at most the first 10 matching results
