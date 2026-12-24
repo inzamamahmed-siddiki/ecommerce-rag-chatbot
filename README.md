@@ -2,6 +2,15 @@
 
 A chatbot for an e-commerce platform that answers policy questions and searches products in plain English.
 
+## 📸 Demo
+**Product search**
+
+PASTE-PRODUCT-SCREENSHOT-HERE
+
+**FAQ answers**
+
+PASTE-FAQ-SCREENSHOT-HERE
+
 ## ✨ What It Does
 | You ask | How it answers |
 |---|---|
@@ -43,6 +52,3 @@ streamlit run main.py
 - Proof of concept with two intents (FAQ and product search)
 - Only `SELECT` queries are run, but generated SQL is not otherwise validated
 - Product answers use only the first 10 matching results
-
-## 🙏 Acknowledgement
-Guided project from Codebasics. Original code Copyright (C) Codebasics Inc.
