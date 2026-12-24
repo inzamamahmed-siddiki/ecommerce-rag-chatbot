@@ -45,4 +45,4 @@ streamlit run main.py
 - Product answers use only the first 10 matching results
 
 ## 🙏 Acknowledgement
-Guided project from Codebasics. Copyright (C) Codebasics Inc. MIT License with additional terms: commercial use is prohibited without written permission, and attribution must be kept.
+Guided project from Codebasics. Original code Copyright (C) Codebasics Inc.
